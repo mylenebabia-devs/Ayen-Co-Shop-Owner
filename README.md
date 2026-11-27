@@ -1,5 +1,5 @@
 # Ayen & Co. — Shop Owner Admin System
-
+Final Examination of IT 314 - Fund. of Database System
 A blush boutique themed PHP/MySQL inventory manager based on the structure of the Clear Eye Optical reference, using Ayen & Co. bag products.
 
 ## Install
